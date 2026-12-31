@@ -28,8 +28,6 @@ and application ID in the workspace's list of mobile apps.
 
 ## Install
 
-Not yet published on pub.dev.
-
 ```sh
 flutter pub add replixa_flutter
 ```

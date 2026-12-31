@@ -18,3 +18,6 @@ example/android/
 example/ios/
 example/.metadata
 example/*.iml
+example/.idea/
+example/README.md
+example/analysis_options.yaml
