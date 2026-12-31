@@ -70,6 +70,47 @@ android {
 
 Install the platform `platforms;android-37.2` with the SDK Manager.
 
+## Widget key and app IDs
+
+The SDK needs your widget key, and your workspace must allow your app.
+
+### 1. Get your widget key
+
+1. Sign in to the [Replixa dashboard](https://dashboard.replixa.io).
+2. Open **Settings › Website**, then **Install guide**.
+3. Copy the value after **Your widget key**. It starts with `wk_`.
+
+The key is public: it is safe to ship in your app. It is the same key that your
+website's install code uses.
+
+### 2. Register your app
+
+1. Open **Settings › Website › Mobile apps** and select **Add app**.
+2. For iOS, choose **iOS** and enter the **Bundle ID** (Xcode: target › General › Identity).
+3. For Android, choose **Android** and enter the **Application ID** (`applicationId` in `android/app/build.gradle.kts`).
+4. Select **Save changes**.
+
+Add one entry per platform: the two IDs can differ. An app that is not listed
+cannot connect.
+
+### 3. Use the key
+
+Pass it to `configure` once, when your app starts:
+
+```dart
+await Replixa.configure('wk_xxxxxxxxxxxxxxxx');
+```
+
+To keep it out of the source code, pass it when you run or build:
+
+```sh
+flutter run --dart-define=REPLIXA_WEBSITE_ID=wk_xxxxxxxxxxxxxxxx
+```
+
+```dart
+await Replixa.configure(const String.fromEnvironment('REPLIXA_WEBSITE_ID'));
+```
+
 ## Usage
 
 ```dart
@@ -145,6 +186,16 @@ route: use `closeChat()` to close it from code. `push` slides from the side give
 by `textDirection` (default: from the device language).
 
 ## Example
+
+First add the example's IDs to your workspace's mobile apps (see
+[Register your app](#2-register-your-app)):
+
+| Platform | ID |
+| --- | --- |
+| iOS | `io.replixa.example.replixaFlutterExample` |
+| Android | `io.replixa.example.replixa_flutter_example` |
+
+Then, from the repository root:
 
 ```sh
 scripts/setup-example.sh
