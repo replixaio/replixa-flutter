@@ -1,5 +1,9 @@
 # replixa_flutter
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/replixaio/replixa-flutter/main/docs/banner.webp" width="100%" alt="Replixa for Flutter: one inbox for every conversation">
+</p>
+
 [Replixa](https://replixa.io) in-app customer chat for Flutter.
 
 This is a thin wrapper: the chat screens are the native Replixa SDKs for
