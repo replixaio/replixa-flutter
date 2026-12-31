@@ -1,0 +1,6 @@
+example/android/
+example/ios/
+build/
+.dart_tool/
+scripts/
+docs/demo.webp
