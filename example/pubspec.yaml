@@ -1,0 +1,17 @@
+name: replixa_flutter_example
+description: Example app of replixa_flutter.
+publish_to: none
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.12.0
+  flutter: ">=3.44.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  replixa_flutter:
+    path: ../
+
+flutter:
+  uses-material-design: true

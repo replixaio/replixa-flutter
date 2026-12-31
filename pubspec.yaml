@@ -1,0 +1,31 @@
+name: replixa_flutter
+description: Replixa in-app customer chat for Flutter. A thin wrapper over the native Replixa SDKs for iOS and Android.
+version: 1.0.0
+homepage: https://replixa.io
+repository: https://github.com/replixaio/replixa-flutter
+issue_tracker: https://github.com/replixaio/replixa-flutter/issues
+topics:
+  - chat
+  - customer-support
+  - live-chat
+
+environment:
+  sdk: ^3.12.0
+  flutter: ">=3.44.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  plugin:
+    platforms:
+      android:
+        package: io.replixa.flutter
+        pluginClass: ReplixaFlutterPlugin
+      ios:
+        pluginClass: ReplixaFlutterPlugin

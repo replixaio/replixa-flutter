@@ -1,0 +1,16 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+  <application>
+    <!-- Replixa.openChat with sheet or push -->
+    <activity
+      android:name="io.replixa.flutter.ReplixaPresentationActivity"
+      android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboardHidden"
+      android:exported="false"
+      android:theme="@style/ReplixaPresentation"
+      android:windowSoftInputMode="adjustResize" />
+
+    <provider
+      android:name="io.replixa.flutter.ReplixaStartupProvider"
+      android:authorities="${applicationId}.replixa.flutter.startup"
+      android:exported="false" />
+  </application>
+</manifest>
